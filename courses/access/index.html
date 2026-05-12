@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microsoft Access Tutorial - Mukoma</title>
+  <meta name="description" content="Microsoft Access helps you create databases for customers, stock, employees, projects and other structured records. This course teaches Access from scratch using practical examples.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../../css/global.css">
+  <link rel="stylesheet" href="../../css/course.css">
+  <link rel="stylesheet" href="access.css">
+</head>
+<body class="course-shell">
+  <div id="site-header"></div>
+  <aside class="course-sidebar" id="courseSidebar" aria-label="Microsoft Access lessons">
+    <div class="sidebar-brand">
+      <img src="../../images/microsoft-access.svg" alt="">
+      <div>
+        <h1>Microsoft Access</h1>
+        <p>Tutorial</p>
+      </div>
+    </div>
+
+    <nav class="module-nav">
+      <h2>Introduction to Microsoft Access</h2>
+      <a class="phase-topic active" href="#" data-topic="what-is-a-database"><span></span> <span class="topic-label">What is a Database?</span> <i class="fa-solid fa-arrow-right"></i></a>
+      <a class="phase-topic" href="#" data-topic="understanding-database-concepts-tables-records-fields"><span></span> <span class="topic-label">Understanding Database Concepts (tables, records, fields)</span></a>
+      <a class="phase-topic" href="#" data-topic="the-access-interface-ribbon-navigation-pane-object-types"><span></span> <span class="topic-label">The Access Interface (Ribbon, Navigation Pane, Object Types)</span></a>
+      <a class="phase-topic" href="#" data-topic="types-of-objects-in-access-tables-queries-forms-reports"><span></span> <span class="topic-label">Types of Objects in Access (Tables, Queries, Forms, Reports)</span></a>
+
+      <h2>Creating a Database</h2>
+      <a class="phase-topic" href="#" data-topic="creating-a-new-blank-database"><span></span> <span class="topic-label">Creating a New Blank Database</span></a>
+      <a class="phase-topic" href="#" data-topic="saving-and-naming-a-database"><span></span> <span class="topic-label">Saving and Naming a Database</span></a>
+      <a class="phase-topic" href="#" data-topic="opening-and-closing-an-existing-database"><span></span> <span class="topic-label">Opening and Closing an Existing Database</span></a>
+
+      <h2>Tables</h2>
+      <a class="phase-topic" href="#" data-topic="creating-a-table-in-design-view"><span></span> <span class="topic-label">Creating a Table in Design View</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-table-using-datasheet-view"><span></span> <span class="topic-label">Creating a Table using Datasheet View</span></a>
+      <a class="phase-topic" href="#" data-topic="field-names-data-types-and-field-properties"><span></span> <span class="topic-label">Field Names, Data Types, and Field Properties</span></a>
+      <a class="phase-topic" href="#" data-topic="setting-a-primary-key"><span></span> <span class="topic-label">Setting a Primary Key</span></a>
+      <a class="phase-topic" href="#" data-topic="entering-and-editing-records-filling-the-table"><span></span> <span class="topic-label">Entering and Editing Records (Filling the Table)</span></a>
+      <a class="phase-topic" href="#" data-topic="formatting-and-adjusting-columns"><span></span> <span class="topic-label">Formatting and Adjusting Columns</span></a>
+      <a class="phase-topic" href="#" data-topic="importing-data-into-a-table-from-excel-etc"><span></span> <span class="topic-label">Importing Data into a Table (from Excel, etc.)</span></a>
+
+      <h2>Relationships</h2>
+      <a class="phase-topic" href="#" data-topic="understanding-table-relationships-one-to-one-one-to-many"><span></span> <span class="topic-label">Understanding Table Relationships (One-to-One, One-to-Many)</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-relationships-between-tables"><span></span> <span class="topic-label">Creating Relationships between Tables</span></a>
+      <a class="phase-topic" href="#" data-topic="enforcing-referential-integrity"><span></span> <span class="topic-label">Enforcing Referential Integrity</span></a>
+
+      <h2>Queries</h2>
+      <a class="phase-topic" href="#" data-topic="what-is-a-query"><span></span> <span class="topic-label">What is a Query?</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-select-query-using-the-query-wizard"><span></span> <span class="topic-label">Creating a Select Query using the Query Wizard</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-query-in-design-view"><span></span> <span class="topic-label">Creating a Query in Design View</span></a>
+      <a class="phase-topic" href="#" data-topic="adding-criteria-and-filters-to-queries"><span></span> <span class="topic-label">Adding Criteria and Filters to Queries</span></a>
+      <a class="phase-topic" href="#" data-topic="sorting-query-results"><span></span> <span class="topic-label">Sorting Query Results</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-calculated-fields-in-a-query"><span></span> <span class="topic-label">Creating Calculated Fields in a Query</span></a>
+      <a class="phase-topic" href="#" data-topic="action-queries-update-delete-append-make-table"><span></span> <span class="topic-label">Action Queries (Update, Delete, Append, Make-Table)</span></a>
+
+      <h2>Forms</h2>
+      <a class="phase-topic" href="#" data-topic="what-is-a-form-and-why-use-it"><span></span> <span class="topic-label">What is a Form and Why Use It?</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-form-using-the-form-wizard"><span></span> <span class="topic-label">Creating a Form using the Form Wizard</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-form-in-design-view"><span></span> <span class="topic-label">Creating a Form in Design View</span></a>
+      <a class="phase-topic" href="#" data-topic="adding-and-formatting-controls-text-boxes-labels-buttons"><span></span> <span class="topic-label">Adding and Formatting Controls (Text Boxes, Labels, Buttons)</span></a>
+      <a class="phase-topic" href="#" data-topic="using-forms-to-enter-and-edit-data"><span></span> <span class="topic-label">Using Forms to Enter and Edit Data</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-subform"><span></span> <span class="topic-label">Creating a Subform</span></a>
+
+      <h2>Reports</h2>
+      <a class="phase-topic" href="#" data-topic="what-is-a-report"><span></span> <span class="topic-label">What is a Report?</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-report-using-the-report-wizard"><span></span> <span class="topic-label">Creating a Report using the Report Wizard</span></a>
+      <a class="phase-topic" href="#" data-topic="creating-a-report-in-design-view"><span></span> <span class="topic-label">Creating a Report in Design View</span></a>
+      <a class="phase-topic" href="#" data-topic="grouping-and-sorting-data-in-reports"><span></span> <span class="topic-label">Grouping and Sorting Data in Reports</span></a>
+      <a class="phase-topic" href="#" data-topic="adding-totals-averages-and-calculations"><span></span> <span class="topic-label">Adding Totals, Averages, and Calculations</span></a>
+      <a class="phase-topic" href="#" data-topic="formatting-and-printing-a-report"><span></span> <span class="topic-label">Formatting and Printing a Report</span></a>
+
+      <h2>Revision & Practical Assessment</h2>
+      <a class="phase-topic" href="#" data-topic="end-to-end-project-build-a-complete-small-database-from-scratch"><span></span> <span class="topic-label">End-to-End Project (Build a complete small database from scratch)</span></a>
+      <a class="phase-topic" href="#" data-topic="practical-test-assessment"><span></span> <span class="topic-label">Practical Test / Assessment</span></a>
+    </nav>
+  </aside>
+
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+
+  <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-expanded="false" aria-controls="courseSidebar">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <main class="tutorial-shell">
+    <article class="tutorial-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <i class="fa-solid fa-angle-right"></i>
+        <span>Microsoft Access</span>
+      </nav>
+
+      <section class="tutorial-hero" aria-label="microsoft access tutorial">
+        <div class="tutorial-hero-copy">
+          <span class="hero-badge"><i class="fa-solid fa-code"></i> Microsoft Access</span>
+          <h1>Simply Easy Learning</h1>
+          <p>Step-by-step tutorials to build practical skills with confidence.</p>
+          <div class="hero-features" aria-label="Course highlights">
+            <span><i class="fa-regular fa-bookmark"></i> Beginner Friendly</span>
+            <span><i class="fa-solid fa-rocket"></i> Practical Projects</span>
+            <span><i class="fa-regular fa-sparkles"></i> AI Assisted Learning</span>
+          </div>
+        </div>
+        <div class="hero-code-mark" aria-hidden="true">
+          <div class="hero-window-dots"><span></span><span></span><span></span></div>
+          <i class="fa-solid fa-code"></i>
+        </div>
+      </section>
+
+      <h2 class="tutorial-title">Microsoft Access Tutorial</h2>
+
+      <div class="access-topic-carousel" aria-label="Microsoft Access topics">
+        <button class="access-topic-scroll" type="button" data-topic-scroll="left" aria-label="Scroll topics left"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="tutorial-actions access-topic-buttons" id="accessTopicScroller">
+          <button type="button" data-topic="what-is-a-database">What is a Database?</button>
+          <button type="button" data-topic="understanding-database-concepts-tables-records-fields">Understanding Database Concepts (tables, records, fields)</button>
+          <button type="button" data-topic="the-access-interface-ribbon-navigation-pane-object-types">The Access Interface (Ribbon, Navigation Pane, Object Types)</button>
+          <button type="button" data-topic="types-of-objects-in-access-tables-queries-forms-reports">Types of Objects in Access (Tables, Queries, Forms, Reports)</button>
+          <button type="button" data-topic="creating-a-new-blank-database">Creating a New Blank Database</button>
+          <button type="button" data-topic="saving-and-naming-a-database">Saving and Naming a Database</button>
+          <button type="button" data-topic="opening-and-closing-an-existing-database">Opening and Closing an Existing Database</button>
+          <button type="button" data-topic="creating-a-table-in-design-view">Creating a Table in Design View</button>
+          <button type="button" data-topic="creating-a-table-using-datasheet-view">Creating a Table using Datasheet View</button>
+          <button type="button" data-topic="field-names-data-types-and-field-properties">Field Names, Data Types, and Field Properties</button>
+          <button type="button" data-topic="setting-a-primary-key">Setting a Primary Key</button>
+          <button type="button" data-topic="entering-and-editing-records-filling-the-table">Entering and Editing Records (Filling the Table)</button>
+          <button type="button" data-topic="formatting-and-adjusting-columns">Formatting and Adjusting Columns</button>
+          <button type="button" data-topic="importing-data-into-a-table-from-excel-etc">Importing Data into a Table (from Excel, etc.)</button>
+          <button type="button" data-topic="understanding-table-relationships-one-to-one-one-to-many">Understanding Table Relationships (One-to-One, One-to-Many)</button>
+          <button type="button" data-topic="creating-relationships-between-tables">Creating Relationships between Tables</button>
+          <button type="button" data-topic="enforcing-referential-integrity">Enforcing Referential Integrity</button>
+          <button type="button" data-topic="what-is-a-query">What is a Query?</button>
+          <button type="button" data-topic="creating-a-select-query-using-the-query-wizard">Creating a Select Query using the Query Wizard</button>
+          <button type="button" data-topic="creating-a-query-in-design-view">Creating a Query in Design View</button>
+          <button type="button" data-topic="adding-criteria-and-filters-to-queries">Adding Criteria and Filters to Queries</button>
+          <button type="button" data-topic="sorting-query-results">Sorting Query Results</button>
+          <button type="button" data-topic="creating-calculated-fields-in-a-query">Creating Calculated Fields in a Query</button>
+          <button type="button" data-topic="action-queries-update-delete-append-make-table">Action Queries (Update, Delete, Append, Make-Table)</button>
+          <button type="button" data-topic="what-is-a-form-and-why-use-it">What is a Form and Why Use It?</button>
+          <button type="button" data-topic="creating-a-form-using-the-form-wizard">Creating a Form using the Form Wizard</button>
+          <button type="button" data-topic="creating-a-form-in-design-view">Creating a Form in Design View</button>
+          <button type="button" data-topic="adding-and-formatting-controls-text-boxes-labels-buttons">Adding and Formatting Controls (Text Boxes, Labels, Buttons)</button>
+          <button type="button" data-topic="using-forms-to-enter-and-edit-data">Using Forms to Enter and Edit Data</button>
+          <button type="button" data-topic="creating-a-subform">Creating a Subform</button>
+          <button type="button" data-topic="what-is-a-report">What is a Report?</button>
+          <button type="button" data-topic="creating-a-report-using-the-report-wizard">Creating a Report using the Report Wizard</button>
+          <button type="button" data-topic="creating-a-report-in-design-view">Creating a Report in Design View</button>
+          <button type="button" data-topic="grouping-and-sorting-data-in-reports">Grouping and Sorting Data in Reports</button>
+          <button type="button" data-topic="adding-totals-averages-and-calculations">Adding Totals, Averages, and Calculations</button>
+          <button type="button" data-topic="formatting-and-printing-a-report">Formatting and Printing a Report</button>
+          <button type="button" data-topic="end-to-end-project-build-a-complete-small-database-from-scratch">End-to-End Project (Build a complete small database from scratch)</button>
+          <button type="button" data-topic="practical-test-assessment">Practical Test / Assessment</button>
+        </div>
+        <button class="access-topic-scroll" type="button" data-topic-scroll="right" aria-label="Scroll topics right"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+
+      <section class="access-lesson-panel" id="accessLessonPanel" aria-live="polite"></section>
+    </article>
+
+    <aside class="ad-rail" aria-label="Advertisement space">
+      <div class="ad-card ad-video">
+        <div class="ad-top"></div>
+        <div class="ad-bottom"><a href="#">Learn More</a></div>
+      </div>
+      <div class="ad-card ad-google"><span>Google Ads</span><strong>Ad space reserved</strong><p>300 x 250</p></div>
+      <div class="ad-card ad-google"><span>Google Ads</span><strong>Ad space reserved</strong><p>300 x 250</p></div>
+    </aside>
+  </main>
+
+  <script src="../../js/global.js"></script>
+  <script src="topics/topic-order.js"></script>
+  <script src="access.js"></script>
+</body>
+</html>

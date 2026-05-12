@@ -1,0 +1,6 @@
+/* Linux course styles */
+:root {
+  --course-color: #DE7356;
+}
+.lesson-num { background: #DE735622; color: #DE7356; }
+.badge-course { background: #DE735622; color: #DE7356; }

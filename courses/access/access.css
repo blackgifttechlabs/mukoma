@@ -1,0 +1,131 @@
+/* Microsoft Access course styles */
+:root {
+  --course-color: #DE7356;
+}
+.lesson-num { background: #DE735622; color: #DE7356; }
+.badge-course { background: #DE735622; color: #DE7356; }
+
+.access-topic-carousel {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 42px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.access-topic-scroll {
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #374a54;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+}
+
+.access-topic-scroll:hover {
+  background: #f8fafc;
+}
+
+.access-topic-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.access-topic-buttons::-webkit-scrollbar {
+  display: none;
+}
+
+.access-topic-buttons button {
+  flex: 0 0 auto;
+  max-width: 360px;
+  min-height: 36px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 16px;
+  background: #374a54;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.access-topic-buttons button:hover {
+  background: #263740;
+}
+
+.access-topic-buttons button.active {
+  background: #DE7356;
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(222, 115, 86, 0.24);
+}
+
+.access-topic-buttons button.active::before {
+  content: '\f058';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.access-lesson-panel {
+  margin-top: 22px;
+}
+
+.lesson-module-label {
+  margin-bottom: 8px;
+  color: #DE7356;
+  font-size: 13px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.access-video-embed {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 22px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #111827;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.access-video-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.access-lesson-nav button {
+  min-height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 6px;
+  background: #edf4ff;
+  color: #27364f;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.access-lesson-nav button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
